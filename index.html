@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Notion Music Player V2</title>
+
+
+<link rel="stylesheet" href="./style.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+
+
+<div class="player" id="mainContainer">
+
+
+
+    <!-- Rotating Album -->
+
+    <div class="album" id="albumArt">
+
+
+        <img
+
+        id="albumImg"
+
+        src="./images/01_CAGNET-True-True-Piano-Version.jpg"
+
+        alt="Album Cover"
+
+        >
+
+
+    </div>
+
+
+
+
+
+    <!-- Player Content -->
+
+    <div class="playerContent">
+
+
+
+        <!-- Song Info -->
+
+        <div class="songDetails" id="songDetails">
+
+
+            <div 
+            class="songName"
+            id="songName">
+
+            True True (Piano Version)
+
+            </div>
+
+
+
+            <div 
+            class="artists"
+            id="artists">
+
+            CAGNET
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+        <!-- Progress -->
+
+        <div 
+        class="seekBarContainer"
+        id="seekBarContainer">
+
+
+
+            <div 
+            class="seekBar"
+            id="seekBar">
+
+
+                <div 
+                class="seekProgress"
+                id="seekProgress">
+
+
+                    <div 
+                    class="seekHandle"
+                    id="seekHandle">
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+            <div class="timeDisplay">
+
+
+                <span id="currentTime">
+                0:00
+                </span>
+
+
+
+                <span id="totalTime">
+                0:00
+                </span>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+        <!-- Controls -->
+
+        <div 
+        class="playerControls"
+        id="playerControls">
+
+
+
+            <!-- Previous -->
+
+            <button 
+            class="control-btn"
+            id="prevBtn">
+
+
+                <svg 
+                xmlns="http://www.w3.org/2000/svg"
+                width="25"
+                height="25"
+                viewBox="0 0 24 24"
+                fill="black">
+
+
+                    <polygon points="11 19 2 12 11 5 11 19"></polygon>
+
+                    <polygon points="22 19 13 12 22 5 22 19"></polygon>
+
+
+                </svg>
+
+
+            </button>
+
+
+
+
+
+
+
+
+            <!-- Play -->
+
+            <button 
+            class="control-btn playButton"
+            id="playPauseBtn">
+
+
+                <svg 
+                id="playIcon"
+                xmlns="http://www.w3.org/2000/svg"
+                width="25"
+                height="25"
+                viewBox="0 0 24 24"
+                fill="black">
+
+
+                    <polygon points="6 3 20 12 6 21 6 3"></polygon>
+
+
+                </svg>
+
+
+            </button>
+
+
+
+
+
+
+
+
+
+            <!-- Next -->
+
+            <button 
+            class="control-btn"
+            id="nextBtn">
+
+
+                <svg 
+                xmlns="http://www.w3.org/2000/svg"
+                width="25"
+                height="25"
+                viewBox="0 0 24 24"
+                fill="black">
+
+
+                    <polygon points="13 19 22 12 13 5 13 19"></polygon>
+
+                    <polygon points="2 19 11 12 2 5 2 19"></polygon>
+
+
+                </svg>
+
+
+
+            </button>
+
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+
+</div>
+
+
+
+
+
+<!-- Hidden Audio -->
+
+<audio id="audio"></audio>
+
+
+
+
+
+
+
+<!-- GSAP -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Draggable.min.js"></script>
+
+
+
+
+
+<!-- Main JS -->
+
+<script src="./script.js"></script>
+
+
+
+</body>
+
+
+</html>
